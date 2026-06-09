@@ -1,0 +1,8 @@
+interface:
+  display_name: "PPT 4K Export"
+  short_description: "Export PowerPoint slides as crisp 4K/8K images"
+  default_prompt: "Use $ppt-4k-export to export this PowerPoint deck as 4K PNG slides."
+
+policy:
+  allow_implicit_invocation: true
+

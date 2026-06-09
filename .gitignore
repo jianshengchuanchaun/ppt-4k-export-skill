@@ -1,0 +1,7 @@
+*.tmp
+*.log
+*_4k_png/
+*_4k_jpg/
+*_4k_tif/
+test_output/
+
